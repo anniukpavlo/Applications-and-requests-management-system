@@ -1,0 +1,5 @@
+1;0000000000;Default Admin;administrator;Admin
+2;0666477586;Tester;password!;User
+3;0123123123;teste;password123;User
+4;0010101010;qwpieqwe;password;User
+5;0998877665;Tester Test Test;stongpass0!;User

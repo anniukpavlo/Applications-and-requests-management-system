@@ -1,0 +1,17 @@
+System Report
+Generated at: 2026-04-15
+
+1. User Analytics
+Total registered users: 5
+
+2. Ticket Analytics
+Total created tickets: 10
+Pending: 0
+In Progress / Under Moderation: 5
+Resolved / Accepted: 4
+Rejected: 1
+Tickets with admin response: 3 (30.00%)
+
+3. Category Insights
+default: 9
+test: 1
